@@ -1,2 +1,14 @@
 # OIBSIP_WebDevelopment_Task1
-Built a responsive landing page using HTML and CSS and gained hands-on experience in front-end development.
+# OIBSIP_WebDevelopment_Task1
+# Oasis Infobyte Internship - Task 1 Landing Page
+
+## Objective
+Create a responsive Landing Page using HTML and CSS.
+
+## Tools Used
+- HTML
+- CSS
+- VS Code
+- GitHub
+
+## Outcome
